@@ -1,0 +1,1477 @@
+{
+  "overview": {
+    "total_videos_analyzed": 169,
+    "successful_transcripts": 0,
+    "plan_duration": "12 أسابيع (3 أشهر)",
+    "target_audience": "المهتمين بتعلم GTM Engineering و Clay في العالم العربي",
+    "main_focus": "تقديم محتوى تعليمي عملي بالعربية عن Clay و GTM Engineering"
+  },
+  "content_pillars": [
+    "أساسيات Clay.com",
+    "GTM Engineering",
+    "Lead Generation",
+    "Cold Email & Automation",
+    "LinkedIn Automation",
+    "Web Scraping & Data",
+    "قصص نجاح وحالات عملية"
+  ],
+  "youtube_plan": [
+    {
+      "video_number": 1,
+      "title_ar": "دليل Clay.com الشامل للمبتدئين - تعلم GTM Engineering من الصفر",
+      "title_en": "Complete Clay.com Guide for Beginners - Learn GTM Engineering from Zero",
+      "category": "Clay_Basics",
+      "duration": "20-30 دقيقة",
+      "description_ar": "شرح شامل لأساسيات Clay.com وكيفية استخدامه في هندسة التسويق",
+      "key_topics": [
+        "مقدمة عن Clay",
+        "إنشاء أول جدول",
+        "استخدام Enrichments",
+        "الربط مع الأدوات"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "Clay Tutorial",
+        "مبتدئين",
+        "Basics"
+      ],
+      "target_audience": "المبتدئين في Clay والراغبين في تعلم GTM"
+    },
+    {
+      "video_number": 2,
+      "title_ar": "كيف تصبح GTM Engineer محترف في 2025",
+      "title_en": "How to Become a Professional GTM Engineer in 2025",
+      "category": "GTM_Engineering",
+      "duration": "15-20 دقيقة",
+      "description_ar": "خارطة طريق كاملة للعمل كمهندس تسويق ذهاب للسوق",
+      "key_topics": [
+        "ما هو GTM Engineer",
+        "المهارات المطلوبة",
+        "الأدوات الأساسية",
+        "كيف تبدأ"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "GTM Engineer",
+        "Go To Market",
+        "هندسة التسويق"
+      ],
+      "target_audience": "المهتمين بالعمل كـ GTM Engineer"
+    },
+    {
+      "video_number": 3,
+      "title_ar": "أتمتة البريد الإلكتروني الباردة باستخدام Clay + Smartlead",
+      "title_en": "Automate Cold Email with Clay + Smartlead",
+      "category": "Cold_Email",
+      "duration": "12-15 دقيقة",
+      "description_ar": "طريقة عملية لأتمتة حملات البريد الإلكتروني من البداية للنهاية",
+      "key_topics": [
+        "إعداد Clay",
+        "ربط Smartlead",
+        "كتابة رسائل مخصصة",
+        "تتبع النتائج"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "Cold Email",
+        "بريد بارد",
+        "Email Marketing"
+      ],
+      "target_audience": "فرق المبيعات والتسويق"
+    },
+    {
+      "video_number": 4,
+      "title_ar": "استخراج بيانات LinkedIn باستخدام Clay - مجاناً",
+      "title_en": "Extract LinkedIn Data Using Clay - Free",
+      "category": "Web_Scraping",
+      "duration": "10-12 دقيقة",
+      "description_ar": "تعلم كيفية استخراج بيانات الشركات والموظفين من LinkedIn",
+      "key_topics": [
+        "Sales Navigator",
+        "استخراج البيانات",
+        "تنظيف البيانات",
+        "تصدير القوائم"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "Web Scraping",
+        "استخراج بيانات",
+        "Data"
+      ],
+      "target_audience": "محللي البيانات ومطوري الأعمال"
+    },
+    {
+      "video_number": 5,
+      "title_ar": "بناء نظام Lead Generation كامل بـ Clay.com",
+      "title_en": "Build Complete Lead Generation System with Clay.com",
+      "category": "Lead_Generation",
+      "duration": "18-25 دقيقة",
+      "description_ar": "نظام متكامل لتوليد العملاء المحتملين تلقائياً",
+      "key_topics": [
+        "العثور على الشركات",
+        "العثور على الأشخاص",
+        "التحقق من البريد",
+        "الإرسال التلقائي"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "Lead Generation",
+        "عملاء محتملين",
+        "Leads"
+      ],
+      "target_audience": "رواد الأعمال وفرق النمو"
+    },
+    {
+      "video_number": 6,
+      "title_ar": "10 حيل في Clay توفر عليك 700$ شهرياً",
+      "title_en": "10 Clay Hacks That Save You $700/Month",
+      "category": "Clay_Advanced",
+      "duration": "8-10 دقيقة",
+      "description_ar": "طرق ذكية لتوفير التكاليف داخل Clay.com",
+      "key_topics": [
+        "استخدام APIs مجانية",
+        "تحسين Waterfalls",
+        "بدائل رخيصة",
+        "إدارة Credits"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial"
+      ],
+      "target_audience": "الجمهور العام المهتم بـ GTM"
+    },
+    {
+      "video_number": 7,
+      "title_ar": "كيف تجد أول عميل لخدمات Clay.com",
+      "title_en": "How to Find Your First Clay.com Client",
+      "category": "GTM_Engineering",
+      "duration": "12-15 دقيقة",
+      "description_ar": "استراتيجية عملية للحصول على عملاء لخدمات GTM",
+      "key_topics": [
+        "تحديد السوق المستهدف",
+        "بناء Portfolio",
+        "التسعير",
+        "التواصل مع العملاء"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "GTM Engineer",
+        "Go To Market",
+        "هندسة التسويق"
+      ],
+      "target_audience": "المهتمين بالعمل كـ GTM Engineer"
+    },
+    {
+      "video_number": 8,
+      "title_ar": "أتمتة LinkedIn الصحيحة - HeyReach + Clay",
+      "title_en": "Proper LinkedIn Automation - HeyReach + Clay",
+      "category": "LinkedIn_Automation",
+      "duration": "14-16 دقيقة",
+      "description_ar": "كيف تؤتمت رسائل LinkedIn بشكل آمن وفعال",
+      "key_topics": [
+        "إعداد HeyReach",
+        "ربطه مع Clay",
+        "كتابة الرسائل",
+        "تجنب الحظر"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "LinkedIn",
+        "لينكد إن",
+        "Automation"
+      ],
+      "target_audience": "مسوقي B2B ومديري المبيعات"
+    },
+    {
+      "video_number": 9,
+      "title_ar": "استخراج بيانات Google Maps لأي مدينة - مجاناً",
+      "title_en": "Scrape Google Maps Data for Any City - Free",
+      "category": "Web_Scraping",
+      "duration": "8-10 دقيقة",
+      "description_ar": "طريقة سهلة لاستخراج بيانات الشركات المحلية",
+      "key_topics": [
+        "استخدام Outscraper",
+        "تصفية النتائج",
+        "الحصول على معلومات الاتصال",
+        "التصدير إلى Clay"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "Web Scraping",
+        "استخراج بيانات",
+        "Data"
+      ],
+      "target_audience": "محللي البيانات ومطوري الأعمال"
+    },
+    {
+      "video_number": 10,
+      "title_ar": "سكريبت المبيعات الذي أغلق صفقات بـ 500,000$",
+      "title_en": "The Sales Script That Closed $500,000 Deals",
+      "category": "Sales_Scripts",
+      "duration": "15-20 دقيقة",
+      "description_ar": "سكريبت مبيعات مجرب وناجح للمكالمات",
+      "key_topics": [
+        "فتح المكالمة",
+        "اكتشاف الألم",
+        "تقديم الحل",
+        "الإغلاق"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "Sales",
+        "مبيعات",
+        "Script"
+      ],
+      "target_audience": "فرق المبيعات ومديري الحسابات"
+    },
+    {
+      "video_number": 11,
+      "title_ar": "Clay للمبتدئين - 17 دقيقة فقط",
+      "title_en": "Clay for Beginners - Just 17 Minutes",
+      "category": "Clay_Basics",
+      "duration": "17 دقيقة",
+      "description_ar": "دليل سريع ومختصر لفهم Clay.com",
+      "key_topics": [
+        "واجهة Clay",
+        "Columns & Rows",
+        "Enrichments",
+        "أول مشروع"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial",
+        "Clay Tutorial",
+        "مبتدئين",
+        "Basics"
+      ],
+      "target_audience": "المبتدئين في Clay والراغبين في تعلم GTM"
+    },
+    {
+      "video_number": 12,
+      "title_ar": "بناء Email Waterfall احترافي في Clay",
+      "title_en": "Build Professional Email Waterfall in Clay",
+      "category": "Clay_Advanced",
+      "duration": "10-12 دقيقة",
+      "description_ar": "كيف تجد البريد الإلكتروني بأقل تكلفة ممكنة",
+      "key_topics": [
+        "ما هو Waterfall",
+        "ترتيب الأدوات",
+        "توفير Credits",
+        "أفضل الممارسات"
+      ],
+      "thumbnail_ideas": [
+        "خلفية ملونة + نص كبير بالعربية",
+        "صورة شخصية + عناصر جرافيك",
+        "Screenshot من Clay + سهم توضيحي",
+        "أرقام كبيرة + نتائج واضحة"
+      ],
+      "tags": [
+        "GTM",
+        "Clay",
+        "بالعربي",
+        "تعليم",
+        "Tutorial"
+      ],
+      "target_audience": "الجمهور العام المهتم بـ GTM"
+    }
+  ],
+  "social_media": {
+    "linkedin": [
+      {
+        "post_number": 1,
+        "type": "Carousel",
+        "title_ar": "5 أخطاء تقتل حملات البريد الإلكتروني الباردة",
+        "title_en": "5 Mistakes That Kill Cold Email Campaigns",
+        "slides": 6,
+        "description_ar": "كاروسيل تعليمي عن أهم الأخطاء في Cold Email",
+        "cta": "تابعني لمزيد من نصائح GTM Engineering"
+      },
+      {
+        "post_number": 2,
+        "type": "Text Post",
+        "title_ar": "كيف بنيت نظام Lead Generation يجلب 50 عميل محتمل يومياً",
+        "title_en": "How I Built a Lead Gen System That Gets 50 Leads Daily",
+        "description_ar": "قصة نجاح + خطوات عملية",
+        "cta": "علق \"نعم\" وسأرسل لك الدليل الكامل"
+      },
+      {
+        "post_number": 3,
+        "type": "Carousel",
+        "title_ar": "دليل Clay.com للمبتدئين - 10 شرائح",
+        "title_en": "Clay.com Guide for Beginners - 10 Slides",
+        "slides": 10,
+        "description_ar": "شرح مبسط لأساسيات Clay",
+        "cta": "احفظ هذا المنشور للرجوع إليه لاحقاً"
+      },
+      {
+        "post_number": 4,
+        "type": "Video",
+        "title_ar": "شاهد كيف أجد 100 إيميل في 5 دقائق باستخدام Clay",
+        "title_en": "Watch How I Find 100 Emails in 5 Minutes Using Clay",
+        "duration": "60-90 ثانية",
+        "description_ar": "فيديو قصير يشرح العملية",
+        "cta": "شارك هذا مع فريق المبيعات"
+      },
+      {
+        "post_number": 5,
+        "type": "Text Post",
+        "title_ar": "لماذا فشل 90% من مشاريع GTM؟ (والحل)",
+        "title_en": "Why 90% of GTM Projects Fail? (And The Solution)",
+        "description_ar": "تحليل للأخطاء الشائعة",
+        "cta": "ما رأيك؟ شاركني في التعليقات"
+      },
+      {
+        "post_number": 6,
+        "type": "Carousel",
+        "title_ar": "7 أدوات لا غنى عنها لكل GTM Engineer",
+        "title_en": "7 Essential Tools for Every GTM Engineer",
+        "slides": 8,
+        "description_ar": "قائمة الأدوات الضرورية مع الشرح",
+        "cta": "أي أداة تستخدم أنت؟"
+      },
+      {
+        "post_number": 7,
+        "type": "Poll",
+        "title_ar": "ما أكبر تحدي تواجهه في Lead Generation؟",
+        "title_en": "What's Your Biggest Challenge in Lead Generation?",
+        "options": [
+          "العثور على Leads",
+          "التحقق من الإيميلات",
+          "كتابة الرسائل",
+          "التتبع والقياس"
+        ],
+        "description_ar": "استطلاع رأي للتفاعل",
+        "cta": "صوت وشاركنا تجربتك"
+      },
+      {
+        "post_number": 8,
+        "type": "Case Study",
+        "title_ar": "كيف ساعدت شركة على زيادة Leads بنسبة 300%",
+        "title_en": "How I Helped a Company Increase Leads by 300%",
+        "description_ar": "دراسة حالة مفصلة",
+        "cta": "هل تحتاج نفس النتائج؟ راسلني"
+      },
+      {
+        "post_number": 9,
+        "type": "Carousel",
+        "title_ar": "خطة 30 يوم لتعلم GTM Engineering",
+        "title_en": "30-Day Plan to Learn GTM Engineering",
+        "slides": 12,
+        "description_ar": "خطة تعليمية مفصلة",
+        "cta": "احفظ وابدأ اليوم"
+      },
+      {
+        "post_number": 10,
+        "type": "Text Post",
+        "title_ar": "الفرق بين GTM Engineer و Sales Operations",
+        "title_en": "The Difference Between GTM Engineer and Sales Ops",
+        "description_ar": "توضيح للفروقات",
+        "cta": "شارك رأيك"
+      }
+    ],
+    "facebook": [
+      {
+        "post_number": 1,
+        "type": "Video",
+        "title_ar": "تعلم Clay.com في 5 دقائق - للمبتدئين",
+        "title_en": "Learn Clay.com in 5 Minutes - For Beginners",
+        "description_ar": "فيديو تعليمي سريع",
+        "best_time": "الثلاثاء والخميس 8-10 صباحاً"
+      },
+      {
+        "post_number": 2,
+        "type": "Infographic",
+        "title_ar": "مقارنة بين أفضل أدوات GTM Engineering",
+        "title_en": "Comparison of Best GTM Engineering Tools",
+        "description_ar": "إنفوجرافيك مقارن",
+        "best_time": "الأحد والأربعاء 12-2 ظهراً"
+      },
+      {
+        "post_number": 3,
+        "type": "Live Session",
+        "title_ar": "بث مباشر: اسألني أي شيء عن Clay و GTM",
+        "title_en": "Live: Ask Me Anything About Clay & GTM",
+        "description_ar": "جلسة أسئلة وأجوبة حية",
+        "best_time": "الجمعة 6-7 مساءً"
+      },
+      {
+        "post_number": 4,
+        "type": "Tutorial",
+        "title_ar": "كيف تبني أول حملة Lead Generation",
+        "title_en": "How to Build Your First Lead Gen Campaign",
+        "description_ar": "شرح خطوة بخطوة",
+        "best_time": "الثلاثاء 10-12 صباحاً"
+      },
+      {
+        "post_number": 5,
+        "type": "Success Story",
+        "title_ar": "قصة نجاح: من صفر إلى 100 عميل في شهر",
+        "title_en": "Success Story: From 0 to 100 Clients in One Month",
+        "description_ar": "قصة ملهمة مع خطوات عملية",
+        "best_time": "الأحد 1-3 ظهراً"
+      }
+    ],
+    "instagram_reels": [
+      {
+        "reel_number": 1,
+        "duration": "15-30 ثانية",
+        "title_ar": "هذه الأداة ستغير طريقة عملك - Clay.com",
+        "title_en": "This Tool Will Change How You Work - Clay.com",
+        "hook": "توقف عن العمل اليدوي!",
+        "script_ar": "1. المشكلة\n2. الحل (Clay)\n3. النتيجة",
+        "music_style": "موسيقى حماسية",
+        "hashtags": "#GTM #Clay #Automation #LeadGen #Arabic"
+      },
+      {
+        "reel_number": 2,
+        "duration": "30-45 ثانية",
+        "title_ar": "كيف تجد 100 إيميل في دقيقتين",
+        "title_en": "How to Find 100 Emails in 2 Minutes",
+        "hook": "هل تبحث عن عملاء؟",
+        "script_ar": "1. افتح Clay\n2. أضف الشركات\n3. شغل Enrichment\n4. احصل على النتائج",
+        "music_style": "موسيقى سريعة",
+        "hashtags": "#LeadGeneration #Sales #B2B #Tips"
+      },
+      {
+        "reel_number": 3,
+        "duration": "20-30 ثانية",
+        "title_ar": "5 أخطاء في البريد الإلكتروني الباردة",
+        "title_en": "5 Mistakes in Cold Email",
+        "hook": "هل رسائلك لا تحصل على رد؟",
+        "script_ar": "عرض سريع للأخطاء الخمسة",
+        "music_style": "موسيقى تشويقية",
+        "hashtags": "#ColdEmail #EmailMarketing #Sales"
+      },
+      {
+        "reel_number": 4,
+        "duration": "45-60 ثانية",
+        "title_ar": "طريقتي لإيجاد عملاء على LinkedIn",
+        "title_en": "My Method to Find Clients on LinkedIn",
+        "hook": "هذه الطريقة جلبت لي 50 عميل",
+        "script_ar": "شرح الطريقة مع Screen Recording",
+        "music_style": "موسيقى هادئة احترافية",
+        "hashtags": "#LinkedIn #B2B #Networking"
+      },
+      {
+        "reel_number": 5,
+        "duration": "30 ثانية",
+        "title_ar": "هل تعرف ما هو GTM Engineer؟",
+        "title_en": "Do You Know What a GTM Engineer Is?",
+        "hook": "الوظيفة الأعلى طلباً في 2025",
+        "script_ar": "تعريف + مهارات + رواتب",
+        "music_style": "موسيقى حماسية",
+        "hashtags": "#GTMEngineer #CareerTips #Tech"
+      },
+      {
+        "reel_number": 6,
+        "duration": "25-35 ثانية",
+        "title_ar": "أتمتة كل شيء باستخدام هذه الأدوات",
+        "title_en": "Automate Everything with These Tools",
+        "hook": "وفر 10 ساعات أسبوعياً",
+        "script_ar": "عرض سريع للأدوات (Clay, Smartlead, HeyReach)",
+        "music_style": "موسيقى إلكترونية",
+        "hashtags": "#Automation #Productivity #Tools"
+      },
+      {
+        "reel_number": 7,
+        "duration": "40-50 ثانية",
+        "title_ar": "من صفر إلى GTM Engineer في 30 يوم",
+        "title_en": "From Zero to GTM Engineer in 30 Days",
+        "hook": "يمكنك البدء اليوم!",
+        "script_ar": "خطة الـ 30 يوم مختصرة",
+        "music_style": "موسيقى ملهمة",
+        "hashtags": "#Learning #GTM #Career"
+      },
+      {
+        "reel_number": 8,
+        "duration": "20-30 ثانية",
+        "title_ar": "هذا الخطأ يكلفك آلاف الدولارات",
+        "title_en": "This Mistake Costs You Thousands",
+        "hook": "معظم الناس يفعلون هذا!",
+        "script_ar": "شرح الخطأ + الحل السريع",
+        "music_style": "موسيقى تشويقية",
+        "hashtags": "#Business #Money #Tips"
+      },
+      {
+        "reel_number": 9,
+        "duration": "35-45 ثانية",
+        "title_ar": "يوم في حياة GTM Engineer",
+        "title_en": "Day in the Life of a GTM Engineer",
+        "hook": "تعال معي في يومي",
+        "script_ar": "عرض المهام اليومية بشكل سريع",
+        "music_style": "موسيقى vlog",
+        "hashtags": "#DayInMyLife #GTM #Work"
+      },
+      {
+        "reel_number": 10,
+        "duration": "30-40 ثانية",
+        "title_ar": "كيف تحصل على أول عميل بـ Clay",
+        "title_en": "How to Get Your First Client with Clay",
+        "hook": "الطريقة التي نجحت معي",
+        "script_ar": "1. تعلم الأساسيات\n2. ابني Portfolio\n3. تواصل\n4. أغلق الصفقة",
+        "music_style": "موسيقى نجاح",
+        "hashtags": "#Freelancing #FirstClient #Success"
+      }
+    ]
+  },
+  "posting_schedule": [
+    {
+      "week": 1,
+      "start_date": "2025-11-20",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2025-11-20",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-11-23",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2025-11-21",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-11-23",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2025-11-25",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2025-11-22",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-11-24",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2025-11-21",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2025-11-22",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-11-24",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2025-11-26",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "start_date": "2025-11-27",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2025-11-27",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-11-30",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2025-11-28",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-11-30",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2025-12-02",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2025-11-29",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-01",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2025-11-28",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2025-11-29",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-01",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2025-12-03",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "start_date": "2025-12-04",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2025-12-04",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-07",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-05",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-07",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2025-12-09",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-06",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-08",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-05",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-06",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-08",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2025-12-10",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "start_date": "2025-12-11",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2025-12-11",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-14",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-12",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-14",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2025-12-16",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-13",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-15",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-12",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-13",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-15",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2025-12-17",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "start_date": "2025-12-18",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2025-12-18",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-21",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-19",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-21",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2025-12-23",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-20",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-22",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-19",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-20",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-22",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2025-12-24",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "start_date": "2025-12-25",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2025-12-25",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-28",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-26",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2025-12-28",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2025-12-30",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-27",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-29",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2025-12-26",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2025-12-27",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2025-12-29",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2025-12-31",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "start_date": "2026-01-01",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2026-01-01",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-04",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-02",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-04",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2026-01-06",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-03",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-05",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-02",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-03",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-05",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2026-01-07",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "start_date": "2026-01-08",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2026-01-08",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-11",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-09",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-11",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2026-01-13",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-10",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-12",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-09",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-10",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-12",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2026-01-14",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "start_date": "2026-01-15",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2026-01-15",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-18",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-16",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-18",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2026-01-20",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-17",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-19",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-16",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-17",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-19",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2026-01-21",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "start_date": "2026-01-22",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2026-01-22",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-25",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-23",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-01-25",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2026-01-27",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-24",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-26",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-23",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-24",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-01-26",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2026-01-28",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "start_date": "2026-01-29",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2026-01-29",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-02-01",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-30",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-02-01",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2026-02-03",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-31",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-02-02",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2026-01-30",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2026-01-31",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-02-02",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2026-02-04",
+          "time": "7:00 مساءً"
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "start_date": "2026-02-05",
+      "youtube": [
+        {
+          "day": "الأحد",
+          "date": "2026-02-05",
+          "time": "5:00 مساءً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-02-08",
+          "time": "5:00 مساءً"
+        }
+      ],
+      "linkedin": [
+        {
+          "day": "الإثنين",
+          "date": "2026-02-06",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الأربعاء",
+          "date": "2026-02-08",
+          "time": "9:00 صباحاً"
+        },
+        {
+          "day": "الجمعة",
+          "date": "2026-02-10",
+          "time": "9:00 صباحاً"
+        }
+      ],
+      "facebook": [
+        {
+          "day": "الثلاثاء",
+          "date": "2026-02-07",
+          "time": "10:00 صباحاً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-02-09",
+          "time": "10:00 صباحاً"
+        }
+      ],
+      "instagram": [
+        {
+          "day": "الإثنين",
+          "date": "2026-02-06",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الثلاثاء",
+          "date": "2026-02-07",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "الخميس",
+          "date": "2026-02-09",
+          "time": "7:00 مساءً"
+        },
+        {
+          "day": "السبت",
+          "date": "2026-02-11",
+          "time": "7:00 مساءً"
+        }
+      ]
+    }
+  ],
+  "success_metrics": {
+    "youtube": {
+      "target_subscribers": "1,000 مشترك في 3 أشهر",
+      "target_views": "10,000 مشاهدة شهرياً",
+      "target_watch_time": "4,000 ساعة في السنة"
+    },
+    "linkedin": {
+      "target_followers": "2,000 متابع في 3 أشهر",
+      "target_engagement": "5% معدل تفاعل",
+      "target_leads": "20-30 استفسار شهرياً"
+    },
+    "facebook": {
+      "target_followers": "1,500 متابع",
+      "target_reach": "5,000 وصول شهري"
+    },
+    "instagram": {
+      "target_followers": "3,000 متابع",
+      "target_views": "50,000 مشاهدة ريلز شهرياً"
+    }
+  },
+  "recommended_tools": {
+    "video_editing": [
+      "DaVinci Resolve",
+      "CapCut",
+      "Adobe Premiere"
+    ],
+    "graphic_design": [
+      "Canva Pro",
+      "Figma",
+      "Adobe Photoshop"
+    ],
+    "scheduling": [
+      "Buffer",
+      "Later",
+      "Hootsuite"
+    ],
+    "analytics": [
+      "YouTube Studio",
+      "LinkedIn Analytics",
+      "Meta Business Suite"
+    ],
+    "transcription": [
+      "Otter.ai",
+      "Descript"
+    ]
+  }
+}
